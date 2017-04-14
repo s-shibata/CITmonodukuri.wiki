@@ -1,9 +1,9 @@
 * **インストール**
 
-`
+`$ sudo apt-get install evince`
 #!python
 
-$ sudo apt-get install evince
+
 `
 * **GUIを起動**
 
