@@ -9,7 +9,7 @@ Welcome to the CITmonodukuri wiki!
 * [pin配置](https://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-10-339300/pi3_gpio.png "raspberry pi3 pin配置")  
 * [AFP](http://blog.knakajp.com/2013/05/raspberry-pi-3.html)
 
-##Python  
+## Python  
 * [[基本の関数]] 
 
 ## 音声  
@@ -27,7 +27,7 @@ Welcome to the CITmonodukuri wiki!
 * [[Pygame]]  
 * [[参考ソース]]  
 
-##display
+## display
 * [[PDF表示]]
 
 ## dynamixel(motor)
