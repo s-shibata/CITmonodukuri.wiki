@@ -1,4 +1,4 @@
-##HTMLとは
+## HTMLとは
 >HyperText Markup Languageとは、ウェブ上の文書を記述するためのマークアップ言語である。文章の中に記述することでさまざまな機能を記述設定することができる。  
 >Webの基本機能となるハイパーテキストの機能を担っている。HTMLでマークアップされたドキュメントはほかのドキュメントへのハイパーリンクを設定できるハイパーテキストであり、画像・リスト・表などを表現する機能を持つ。この言語で記述された文書はコンテンツと呼ばれる。HTML文書の送受信にはHTTPが用いられるのが、一般的である。
 [Wikipediaより](https://ja.wikipedia.org/wiki/HyperText_Markup_Language)  
@@ -6,7 +6,7 @@
 * ここではHTMLと一緒に、JavaScriptも載せます。基本的に<>とか使ってるのがHTMLです。
 ##調べた関数とか色々
 * [[addEventListener]]
-* [[コメントアウト]]
+
 * [setInterval](https://techacademy.jp/magazine/5537)
     * 一定時間ごとに関数を実行
     * ``` setInterval(function , ms) ```
