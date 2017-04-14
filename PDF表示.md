@@ -7,7 +7,6 @@
 * **GUIを起動**
 
 
-#!python
 
 `startx`
 
