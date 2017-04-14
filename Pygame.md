@@ -1,0 +1,1 @@
+* [pygameインポート失敗の解決サイト](http://hetapy.hatenablog.com/entry/2013/06/21/171817)  
