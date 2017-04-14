@@ -1,7 +1,6 @@
 * **インストール**
 
 `$ sudo apt-get install evince`
-#!python
 
 
 
@@ -16,7 +15,6 @@
 * **evinceを開いてPDFファイルをドラッグ&ドロップ**
 
 
-#!python
 
 `evince`
 
