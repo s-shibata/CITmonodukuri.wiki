@@ -4,24 +4,22 @@
 #!python
 
 
-`
+
 * **GUIを起動**
 
-`
+
 #!python
 
+`startx`
 
-startx
 
-`
 * **evinceを開いてPDFファイルをドラッグ&ドロップ**
 
-`
+
 #!python
 
+`evince`
 
-evince
-`
 
 
 
