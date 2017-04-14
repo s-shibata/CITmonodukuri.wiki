@@ -1,4 +1,4 @@
-##Three.jsとは
+## Three.jsとは
 * OpenGLでできることをWebで使えるようにするためのWebGLをJavaScriptで書けるようにしたやつ
 * 今回はこれで3Dの球を作って、そこにTHETAの映像を貼り付ける
 * [Three.js公式サイト](https://threejs.org/)
