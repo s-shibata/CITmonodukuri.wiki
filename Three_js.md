@@ -38,7 +38,7 @@
     * THREE.Textureのプロパティの一つ。
 * [TextureLoader](http://cityjumperweb.com/2015/12/06/three-js-versions/)
     * 最近のバージョンで、 ``` THREE.ImageUtils.loadTexture ``` が ``` THREE.TextureLoader ``` になった。注意。
-　　* [テクスチャの説明](https://blog.sus-happy.net/three-js/)
+    * [テクスチャの説明](https://blog.sus-happy.net/three-js/)
 * [dispose](http://qiita.com/yomotsu/items/7be847bf2fd08335e8b1)
     * キャッシュされたものを削除してくれるらしいが、役に立つか不明。
 * [Detector.js](http://gupuru.hatenablog.jp/entry/2014/01/05/224813)
