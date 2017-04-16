@@ -40,6 +40,7 @@
     * 最近のバージョンで、 ``` THREE.ImageUtils.loadTexture ``` が ``` THREE.TextureLoader ``` になった。注意。
 * [dispose](http://qiita.com/yomotsu/items/7be847bf2fd08335e8b1)
     * キャッシュされたものを削除してくれるらしいが、役に立つか不明。
+* [Detector.js](http://gupuru.hatenablog.jp/entry/2014/01/05/224813)
 * UVマッピング
     * マッピングの方法を指定する。
     * 正直仕組みはわかんなくてOK。
