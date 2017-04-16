@@ -44,6 +44,7 @@
 * [Detector.js](http://gupuru.hatenablog.jp/entry/2014/01/05/224813)
     * WebGL未サポートブラウザへの対応
 * [【javascript】videoタグを使わずスマホで動画を自動再生できるライブラリ](http://kimagureneet.hatenablog.com/entry/2016/05/13/112851)
+* [Three.jsで動画をテクスチャに指定する](http://qiita.com/edo_m18/items/b697cba36de168e8a608)
 * UVマッピング
     * マッピングの方法を指定する。
     * 正直仕組みはわかんなくてOK。
